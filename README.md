@@ -145,4 +145,4 @@ The reasoning behind each component is documented in the SQL and in the notebook
 
 ## Author
 
-Built by Oliver Arjonilla as part of a data analytics portfolio focused on crypto markets, risk and operations.
+Built by [kaizenbnb](https://github.com/kaizenbnb) as part of a data analytics portfolio focused on crypto markets, risk and operations.
